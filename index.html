@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nishanth Anand</title>
+<meta name="description" content="Nishanth Anand is an M.Tech student at RV College of Engineering working towards a career as an AI engineer.">
+<meta property="og:title" content="Nishanth Anand">
+<meta property="og:description" content="M.Tech student at RV College of Engineering, working towards a career as an AI engineer.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://na007na.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%231a5f8f' d='M0 0h16v16H0z'/%3E%3Cpath fill='none' stroke='%23fff' stroke-width='2' d='M4.5 12.5v-9l7 9v-9'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<style>
+  :root { color-scheme: light; --ink: #17242c; --soft: #52626b; --line: #d8dedf; --link: #1a5f8f; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #fff; color: var(--ink); font: 400 1.0625rem/1.6 "Schibsted Grotesk", system-ui, sans-serif; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 40px); }
+  h1, h2, h3 { margin: 0; line-height: 1.2; text-wrap: balance; letter-spacing: -.01em; }
+  h1 { font-size: clamp(2.6rem, 7vw, 4rem); line-height: 1.05; letter-spacing: -.03em; }
+  h2 { font-size: 1.5rem; }
+  h3 { font-size: 1.2rem; margin-bottom: 6px; }
+  p { margin: 0; max-width: 60ch; }
+  a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+
+  nav { display: flex; justify-content: flex-end; gap: 24px; padding-block: 28px; }
+  nav a { color: inherit; text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
+
+  .intro { padding-block: clamp(48px, 9vw, 104px) clamp(64px, 11vw, 128px); }
+  .intro p { font-size: 1.25rem; margin: 24px 0 28px; max-width: 36em; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+
+  section { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 24px 40px; padding-block: 56px; border-top: 1px solid var(--line); }
+  .entry + .entry { margin-top: 40px; }
+  .soft { color: var(--soft); }
+  .entry p + p { margin-top: 6px; }
+  dl { margin: 0; }
+  dt { font-weight: 700; }
+  dd { margin: 0; }
+  dd + dt { margin-top: 18px; }
+
+  footer { border-top: 1px solid var(--line); padding-block: 56px 72px; }
+
+  @media (max-width: 720px) { section { grid-template-columns: minmax(0, 1fr); padding-block: 44px; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+
+  <main>
+    <div class="intro">
+      <h1>Nishanth Anand</h1>
+      <p>I'm an M.Tech student at RV College of Engineering, Bengaluru, working towards a career as an AI engineer. I build machine learning and LLM projects in Python, with a background in networks and electronics.</p>
+      <div class="links">
+        <a href="https://github.com/NA007na">GitHub</a>
+        <a href="https://www.linkedin.com/in/nishanthanand">LinkedIn</a>
+      </div>
+    </div>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div>
+        <article class="entry">
+          <h3><a href="https://github.com/NA007na/ai-resume-reviewer">AI resume reviewer</a></h3>
+          <p>Checks a resume against a job description using an LLM, and only gives credit for claims it can find in the resume.</p>
+          <p class="soft">Python, FastAPI, Groq, Pydantic</p>
+        </article>
+        <article class="entry">
+          <h3><a href="https://github.com/NA007na/satellite-flood-detection">Satellite flood image transmission</a></h3>
+          <p>Chooses which parts of a radar image to send first over a weak satellite link, then maps the water with a U-Net.</p>
+          <p class="soft">Python, PyTorch, ONNX Runtime, NumPy</p>
+        </article>
+        <article class="entry">
+          <h3><a href="https://github.com/NA007na/Disaster-Resilient-Network-Automation">Disaster-resilient network</a></h3>
+          <p>Uses Q-learning to move network traffic away from damaged links when a disaster warning arrives. Coursework, simplified from <a href="https://github.com/Gyrusk/Disaster-Resilient-Network-Automation">the original repository</a>.</p>
+          <p class="soft">Python, FastAPI, reinforcement learning</p>
+        </article>
+        <article class="entry">
+          <h3><a href="https://github.com/NA007na/SmartCanteenAI">SmartCanteen</a></h3>
+          <p>A canteen ordering app that suggests dishes based on past orders and the time of day.</p>
+          <p class="soft">TypeScript, React Native, Firebase</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div>
+        <div class="entry">
+          <h3>Engineer, Aeronautical Development Agency</h3>
+          <p class="soft">June to October 2025</p>
+          <p>Built C++ tools to process and analyse system data, debugged and optimised older code, and used MATLAB for validation.</p>
+        </div>
+        <div class="entry">
+          <h3>Graduate Engineering Trainee, Yokogawa India</h3>
+          <p class="soft">August 2024 to June 2025</p>
+          <p>Worked on industrial monitoring systems and validation, and helped debug and improve system performance.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div>
+        <div class="entry">
+          <h3>M.Tech, Computer Networking Engineering</h3>
+          <p>RV College of Engineering, expected 2027. CGPA 9.26.</p>
+        </div>
+        <div class="entry">
+          <h3>B.E., Electronics and Communication</h3>
+          <p>SJCE, 2024. CGPA 8.51.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <dl>
+        <dt>AI and ML</dt><dd>PyTorch, ONNX, LLM apps, evaluation, Q-learning</dd>
+        <dt>Languages</dt><dd>Python, C++, C, TypeScript</dd>
+        <dt>Tools</dt><dd>FastAPI, Docker, AWS EC2, Linux, Git</dd>
+        <dt>Certifications</dt><dd>CCNA: Introduction to Networks (Cisco), AWS Cloud Foundations</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>I'm interested in AI engineering roles and internships. The best way to reach me is on <a href="https://www.linkedin.com/in/nishanthanand">LinkedIn</a>.</p>
+  </footer>
+</div>
+</body>
+</html>
